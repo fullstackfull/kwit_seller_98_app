@@ -1,0 +1,30 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "kw-cosmetics",
+          "appId": "1:677098361382:android:e5658e030403686cbb0ce7",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "kw-cosmetics",
+          "configurations": {
+            "android": "1:677098361382:android:e5658e030403686cbb0ce7",
+            "ios": "1:677098361382:ios:7611e5555a00ef2fbb0ce7"
+          }
+        }
+      },
+      "ios": {
+        "default": {
+          "projectId": "kw-cosmetics",
+          "appId": "1:677098361382:ios:7611e5555a00ef2fbb0ce7",
+          "uploadDebugSymbols": true,
+          "fileOutput": "ios/Runner/GoogleService-Info.plist"
+        }
+      }
+    }
+  }
+}
