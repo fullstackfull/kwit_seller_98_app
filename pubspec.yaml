@@ -126,32 +126,34 @@ flutter:
     - assets/language/
     - assets/svg/
     - assets/scenes/
+    - assets/font/rubik/OFL.txt
+    - assets/font/figtree/OFL.txt
 
   fonts:
-    # The two families of the look, each under the SIL Open Font License beside it: Tajawal for a page
-    # in Arabic, Montserrat for one in English. AuraFigures is Montserrat again, as one variable file
-    # that keeps only digits, signs and Latin letters: the thin figures of both languages.
-    - family: Tajawal
+    # The two families of the shop, each under the SIL Open Font License beside it: the first for a page in
+    # Arabic, the second for one in English. AuraFigures is the second again, as one variable file that
+    # keeps only digits, signs and Latin letters: the thin figures of both languages.
+    - family: Rubik
       fonts:
-        - asset: assets/font/tajawal/Tajawal-Regular.ttf
+        - asset: assets/font/rubik/Rubik-Regular.ttf
           weight: 400
-        - asset: assets/font/tajawal/Tajawal-Medium.ttf
+        - asset: assets/font/rubik/Rubik-Medium.ttf
           weight: 500
-        - asset: assets/font/tajawal/Tajawal-Bold.ttf
+        - asset: assets/font/rubik/Rubik-Bold.ttf
           weight: 700
-        - asset: assets/font/tajawal/Tajawal-ExtraBold.ttf
+        - asset: assets/font/rubik/Rubik-ExtraBold.ttf
           weight: 800
-    - family: Montserrat
+    - family: Figtree
       fonts:
-        - asset: assets/font/montserrat/Montserrat-Regular.ttf
+        - asset: assets/font/figtree/Figtree-Regular.ttf
           weight: 400
-        - asset: assets/font/montserrat/Montserrat-Medium.ttf
+        - asset: assets/font/figtree/Figtree-Medium.ttf
           weight: 500
-        - asset: assets/font/montserrat/Montserrat-Bold.ttf
+        - asset: assets/font/figtree/Figtree-Bold.ttf
           weight: 700
     - family: AuraFigures
       fonts:
-        - asset: assets/font/montserrat/Montserrat-Figures.ttf
+        - asset: assets/font/figtree/Figtree-Figures.ttf
     # tool/icon_font/README.md says how it is made.
     - family: MaterialIcons
       fonts:
