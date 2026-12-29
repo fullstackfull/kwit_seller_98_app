@@ -406,7 +406,7 @@ class _ColourSheetState extends State<_ColourSheet> {
   late final TextEditingController _typed =
       TextEditingController(text: widget.first);
   late HSVColor _mixed = HSVColor.fromColor(
-      PlatformThemeColour.parse(widget.first) ?? const Color(0xFF053522));
+      PlatformThemeColour.parse(widget.first) ?? const Color(0xFF13265E));
 
   @override
   void dispose() {
@@ -548,7 +548,7 @@ class _HowItReads extends StatelessWidget {
         for (final (Color ink, String name) in <(Color, String)>[
           (Colors.white, getTranslated('platform_admin_words_white', context)!),
           (
-            const Color(0xFF07150F),
+            const Color(0xFF0A1025),
             getTranslated('platform_admin_words_dark', context)!
           ),
         ])
